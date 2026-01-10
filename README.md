@@ -1,5 +1,10 @@
 # UserRegistrationApp
 A simple app for registering users and displaying them using ASP.NET and React
+- Demo video : 
+
+https://github.com/user-attachments/assets/39b3927a-10ae-4749-aa30-2b2d18ced4a8
+
+
 
 # Prerequisites
 - .NET SDK
