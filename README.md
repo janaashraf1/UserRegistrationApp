@@ -8,7 +8,7 @@ A simple app for registering users and displaying them using ASP.NET and React
 
 - npm
 
-- EF Core CLI tools : dotnet tool install --global dotnet-ef 
+- EF Core CLI tools : dotnet tool install --global dotnet-ef (if required)
 
 # Steps to run the app
 1- Clone the repository : git clone https://github.com/janaashraf1/UserRegistrationApp
